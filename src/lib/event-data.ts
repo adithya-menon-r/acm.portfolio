@@ -387,4 +387,23 @@ export const eventDb: Record<string, Event> = {
       "#Amrita"
     ],
   },
+
+  "bootstrap-2026": {
+    //events/bootstrap-2026 is the route
+    name: "Bootstrap 2026",
+    category: "Induction",
+    sortDate: "2026/08/06",
+    displayDate: "06 Aug 2026",
+    details: "6th August 2026 | Anugraha Hall, Academic Block 3",
+    report:
+      "The Amrita ACM Student Chapter organized \"Bootstrap 2026,\" an induction ceremony to formally welcome new members into the chapter and introduce them to ACM's mission, activities, and opportunities for technical growth. The event brought together students, faculty, and distinguished chief guests from the industry, with an enthusiastic turnout of students from all four years.\n\nThe chapter was honoured to host two chief guests. Mr. Devaraja G, Lead Software Engineer at SprintFour and an alumnus of Amrita Vishwa Vidyapeetham, has built a versatile career in software engineering, with full-stack development roles including at Nanomarx, and as the founder of TheFuturAcad. Ms. Janaki B, Customer Service Engineering Manager at Accenture, brought close to 19 years of experience in software development and currently serves as a Technical Lead for a banking client, focusing on AI-driven enhancements. In her address, she reflected on how the industry has evolved and encouraged inductees to stay adaptable and embrace new technical areas as opportunities for growth.\n\nThe program began with a welcome address and an introduction to the ACM Student Chapter, followed by the addresses from both chief guests. This was followed by the formal induction of new members and an overview of why students should join the ACM Student Chapter and how to join. Students interested in joining as Core Members or ACM Members applied and went through an interview process for selection.\n\nAttendees appreciated the opportunity to interact with industry professionals and found the guest addresses insightful for understanding real-world software engineering roles. Many expressed enthusiasm about contributing to upcoming chapter activities, including hackathons, workshops, and technical sessions.",
+    mainImage: "/events/bootstrap-2026/bootstrap-2026-1.jpg",
+    stats: [{ prefix: "Welcomed Over ", value: 50, suffix: " Students" }],
+    gallery: [
+      "/events/bootstrap-2026/bootstrap-2026-2.jpg",
+      "/events/bootstrap-2026/bootstrap-2026-3.jpg",
+      "/events/bootstrap-2026/bootstrap-2026-4.jpg",
+    ],
+    tags: ["#ACM", "#Induction", "#Amrita", "#Tech", "#Community"],
+  },
 };
