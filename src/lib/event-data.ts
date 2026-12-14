@@ -398,12 +398,40 @@ export const eventDb: Record<string, Event> = {
     report:
       "The Amrita ACM Student Chapter organized \"Bootstrap 2026,\" an induction ceremony to formally welcome new members into the chapter and introduce them to ACM's mission, activities, and opportunities for technical growth. The event brought together students, faculty, and distinguished chief guests from the industry, with an enthusiastic turnout of students from all four years.\n\nThe chapter was honoured to host two chief guests. Mr. Devaraja G, Lead Software Engineer at SprintFour and an alumnus of Amrita Vishwa Vidyapeetham, has built a versatile career in software engineering, with full-stack development roles including at Nanomarx, and as the founder of TheFuturAcad. Ms. Janaki B, Customer Service Engineering Manager at Accenture, brought close to 19 years of experience in software development and currently serves as a Technical Lead for a banking client, focusing on AI-driven enhancements. In her address, she reflected on how the industry has evolved and encouraged inductees to stay adaptable and embrace new technical areas as opportunities for growth.\n\nThe program began with a welcome address and an introduction to the ACM Student Chapter, followed by the addresses from both chief guests. This was followed by the formal induction of new members and an overview of why students should join the ACM Student Chapter and how to join. Students interested in joining as Core Members or ACM Members applied and went through an interview process for selection.\n\nAttendees appreciated the opportunity to interact with industry professionals and found the guest addresses insightful for understanding real-world software engineering roles. Many expressed enthusiasm about contributing to upcoming chapter activities, including hackathons, workshops, and technical sessions.",
     mainImage: "/events/bootstrap-2026/bootstrap-2026-1.jpg",
-    stats: [{ prefix: "Welcomed Over ", value: 50, suffix: " Students" }],
+    stats: [{ prefix: "Welcomed ", value: 50, suffix: "+ Students" }],
     gallery: [
       "/events/bootstrap-2026/bootstrap-2026-2.jpg",
       "/events/bootstrap-2026/bootstrap-2026-3.jpg",
       "/events/bootstrap-2026/bootstrap-2026-4.jpg",
     ],
     tags: ["#ACM", "#Induction", "#Amrita", "#Tech", "#Community"],
+  },
+
+  "code-it-connect-it-python-workshop": {
+    //events/code-it-connect-it-python-workshop is the route
+    name: "Code it. Connect it. – Python Workshop",
+    category: "Workshop",
+    sortDate: "2026/10/09",
+    displayDate: "09 Oct 2026",
+    details: "9th October 2026 | Anugraha Hall, Academic Block 3",
+    report:
+      "The ACM Student Chapter, in collaboration with the OpenAI Student Collective, hosted \"Code it. Connect it. – Python Workshop\", an introductory workshop for first-year students. The session combined an introduction to Python with a practical exploration of ChatGPT Work and plugins.\n\nParticipants were shown how AI can be used for studying, understanding difficult concepts, coding, preparing presentations, and working on academic projects. Hands-on plugin activities gave students the chance to try these workflows for themselves. The focus was on discovering what is possible and using these tools meaningfully in everyday student life.\n\nThe workshop was attended by 50+ students, primarily first-year undergraduates, especially engineering and computer science students who were still exploring programming, AI tools, and university life. A joint poster was shared through first-year class groups, with faculty and student representatives helping spread the word. Many in the audience were exploring ChatGPT Work and its plugins for the first time, and the session wrapped up with an introduction to upcoming studio sessions for students to keep exploring and building.",
+    mainImage: "/events/python-chatgpt-workshop/python-chatgpt-workshop-1.jpg",
+    stats: [{ value: 50, suffix: "+ Students Attended" }],
+    gallery: [
+      "/events/python-chatgpt-workshop/python-chatgpt-workshop-2.jpg",
+      "/events/python-chatgpt-workshop/python-chatgpt-workshop-3.jpg",
+      "/events/python-chatgpt-workshop/python-chatgpt-workshop-4.jpg",
+      "/events/python-chatgpt-workshop/python-chatgpt-workshop-5.jpg",
+    ],
+    tags: [
+      "#Python",
+      "#ChatGPT",
+      "#AI",
+      "#OpenAI",
+      "#ACM",
+      "#Amrita",
+      "#Workshop",
+    ],
   },
 };
