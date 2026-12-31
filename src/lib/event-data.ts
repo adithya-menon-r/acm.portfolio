@@ -434,6 +434,37 @@ export const eventDb: Record<string, Event> = {
       "#Workshop",
     ],
   },
+  "hands-on-with-mcp": {
+    //events/hands-on-with-mcp is the route
+    name: "Hands-On with MCP – Building AI Integrations Using Codex",
+    category: "Workshop",
+    sortDate: "2026/12/16",
+    displayDate: "16 Dec 2026",
+    details: "16th December 2026 | Seminar Hall, Academic Block 3",
+    report:
+      "The ACM Student Chapter and the OpenAI Student Collective at Amrita Coimbatore hosted \"Hands-On with MCP – Building AI Integrations Using Codex\", the second workshop in their series. Over 100 students took part, and while plenty of computer science students were expected, the session drew participants from eight branches: CSE, CCE, EEE, AAR, CYS, ELC, AIM and MEE, including Mechanical Engineering, Automation and Robotics, and AI and Medical Engineering. The poster was shared through community channels and by university email, and students passed it on to friends in other departments.\n\nThe session opened with a simple question: what can an AI assistant actually do? The campus leads and speakers used the example of a single click. If you ask an assistant to press a button on a web page, how does it know which one to choose? A Playwright demonstration showed how the assistant can use the page structure to find the right button. The speakers then explained how the Model Context Protocol (MCP) lets an assistant discover and use tools, and walked through how to share a Python server as a package on PyPI, list it in the MCP Registry or publish it on the Apify Store.\n\nThe room was at its liveliest during the closing quiz, which mixed questions from the workshop with AI trivia, and prizes were given to the top three scorers.",
+    mainImage: "/events/mcp-workshop/mcp-workshop-1.jpg",
+    stats: [
+      { value: 100, suffix: "+ Students Attended" },
+    ],
+    gallery: [
+      "/events/mcp-workshop/mcp-workshop-2.jpg",
+      "/events/mcp-workshop/mcp-workshop-3.jpg",
+      "/events/mcp-workshop/mcp-workshop-4.jpg",
+      "/events/mcp-workshop/mcp-workshop-5.jpg",
+      "/events/mcp-workshop/mcp-workshop-6.jpg",
+      "/events/mcp-workshop/mcp-workshop-7.jpg",
+    ],
+    tags: [
+      "#MCP",
+      "#Codex",
+      "#AI",
+      "#OpenAI",
+      "#ACM",
+      "#Amrita",
+      "#Workshop",
+    ],
+  },
   "reinforcement-learning-battle-of-the-dots": {
     //events/reinforcement-learning-battle-of-the-dots is the route
     name: "Reinforcement Learning & Battle of the Dots",
@@ -457,6 +488,39 @@ export const eventDb: Record<string, Event> = {
     tags: [
       "#ReinforcementLearning",
       "#QLearning",
+      "#AI",
+      "#OpenAI",
+      "#ACM",
+      "#Amrita",
+      "#Workshop",
+    ],
+  },
+  "game-development-and-game-jam": {
+    //events/game-development-and-game-jam is the route
+    name: "Game Development & Game Jam",
+    category: "Workshop",
+    sortDate: "2026/12/29",
+    displayDate: "29 Dec 2026",
+    details: "29th December 2026 | Seminar Hall, Academic Block 3",
+    report:
+      "The fourth OpenAI Student Collective workshop at Amrita Coimbatore, \"Game Development and Game Jam\", introduced students to building playable games with GPT-6.3 Astra. With 80+ participants, the session was designed around building, testing and sharing a working game, rather than simply watching a demonstration.\n\nThe session began with a demonstration of how a game evolves through successive prompts. Students saw how changing a prompt could alter the setting, visual style, objectives, controls and gameplay mechanics, and were encouraged to test each version, identify what was not working and refine their instructions.\n\nStudents then took part in a live Game Jam. Each participant chose an original idea, built the game within the allotted time and tested it before submitting it to a custom platform that made every game available for others to play. Once submissions closed, students played their peers' games and rated them across multiple rounds of community voting, which determined the final winners.\n\nBy the end of the workshop, 67 unique playable games had been built and submitted. The highlight was seeing students use the same tools to create very different games, then celebrate the winners chosen by the community.",
+    mainImage: "/events/game-jam-workshop/game-jam-workshop-1.jpg",
+    stats: [
+      { value: 80, suffix: "+ Students Attended" },
+      { value: 67, suffix: " Games Built" },
+    ],
+    gallery: [
+      "/events/game-jam-workshop/game-jam-workshop-2.jpg",
+      "/events/game-jam-workshop/game-jam-workshop-3.jpg",
+      "/events/game-jam-workshop/game-jam-workshop-4.jpg",
+      "/events/game-jam-workshop/game-jam-workshop-5.jpg",
+      "/events/game-jam-workshop/game-jam-workshop-6.jpg",
+      "/events/game-jam-workshop/game-jam-workshop-7.jpg",
+      "/events/game-jam-workshop/game-jam-workshop-8.jpg",
+    ],
+    tags: [
+      "#GameJam",
+      "#GameDev",
       "#AI",
       "#OpenAI",
       "#ACM",

@@ -15,18 +15,11 @@ export const Faculty: Person[] = [
     date: "2020 - Present",
   },
   {
-    name: "Dr. Aarthi R.",
-    title: "Assistant Professor (Sl.Gd.)",
-    photo: "/team/faculty/dr-aarthi-r.jpg",
-    social: "https://www.amrita.edu/faculty/r-aarthi/",
-    date: "2020 - Present",
-  },
-  {
-    name: "Dr. Anuragi Arti Narayandas",
-    title: "Assistant Professor",
-    photo: "/team/faculty/dr-arti-anuragi.jpg",
-    social: "https://www.amrita.edu/faculty/anuragi-arti-narayandas/",
-    date: "2022 - Present",
+    name: "Krishna Priya G.",
+    title: "Assistant Professor (OC)",
+    photo: "/team/faculty/krishna-priya-g.jpg",
+    social: "https://www.amrita.edu/faculty/krishna-priya-g/",
+    date: "2026 - Present",
   },
 ];
 
