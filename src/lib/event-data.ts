@@ -434,6 +434,31 @@ export const eventDb: Record<string, Event> = {
       "#Workshop",
     ],
   },
+  "train-your-own-ai": {
+    //events/train-your-own-ai is the route
+    name: "Train Your Own AI",
+    category: "Workshop",
+    sortDate: "2026/12/09",
+    displayDate: "09 Dec 2026",
+    details: "9th December 2026 | Seminar Hall, Academic Block 3",
+    report:
+      "\"Train Your Own AI\" was a hands-on machine learning workshop where students taught a computer to recognise their own hand gestures, then used that model to play a game. The session opened with a simple question: can a computer see your hand? Students learned that a computer only sees a grid of pixels, each just three numbers for red, green and blue, and that, just as people learn to recognise a cat from the examples they have seen, a computer can learn patterns from labelled photos instead of hand-written rules.\n\nUsing Google's Teachable Machine, every participant collected webcam photos of an open hand and of no hand at all, trained an image model in the browser and tested it live, watching the confidence bars climb past 90%. Along the way the speakers explained why variety in the data matters, why recording the same pose a thousand times leads to overfitting, and how a neural network improves itself round after round during training.\n\nStudents then exported their models and loaded them into Stretch3, a version of Scratch with AI blocks, to control two games with their hands: Car Racer, where the gesture switches lanes to dodge oncoming cars, and Catch the Apples, where it moves a bowl to catch falling fruit. The session ended with a high-score challenge played with hands only, no keyboard, and a recap of how every student had just built an AI of their own.",
+    mainImage: "/events/train-your-own-ai/train-your-own-ai-1.jpg",
+    gallery: [
+      "/events/train-your-own-ai/train-your-own-ai-2.jpg",
+      "/events/train-your-own-ai/train-your-own-ai-3.jpg",
+      "/events/train-your-own-ai/train-your-own-ai-4.jpg",
+      "/events/train-your-own-ai/train-your-own-ai-5.jpg",
+    ],
+    tags: [
+      "#MachineLearning",
+      "#TeachableMachine",
+      "#AI",
+      "#ACM",
+      "#Amrita",
+      "#Workshop",
+    ],
+  },
   "hands-on-with-mcp": {
     //events/hands-on-with-mcp is the route
     name: "Hands-On with MCP – Building AI Integrations Using Codex",
