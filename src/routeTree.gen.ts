@@ -10,30 +10,15 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as TeamIndexRouteImport } from './routes/team/index'
-import { Route as JoinUsIndexRouteImport } from './routes/join-us/index'
-import { Route as EventsIndexRouteImport } from './routes/events/index'
 import { Route as AlumniIndexRouteImport } from './routes/alumni/index'
+import { Route as EventsIndexRouteImport } from './routes/events/index'
 import { Route as EventsEventIdRouteImport } from './routes/events/$eventId'
+import { Route as JoinUsIndexRouteImport } from './routes/join-us/index'
+import { Route as TeamIndexRouteImport } from './routes/team/index'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const TeamIndexRoute = TeamIndexRouteImport.update({
-  id: '/team/',
-  path: '/team/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const JoinUsIndexRoute = JoinUsIndexRouteImport.update({
-  id: '/join-us/',
-  path: '/join-us/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const EventsIndexRoute = EventsIndexRouteImport.update({
-  id: '/events/',
-  path: '/events/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AlumniIndexRoute = AlumniIndexRouteImport.update({
@@ -41,19 +26,34 @@ const AlumniIndexRoute = AlumniIndexRouteImport.update({
   path: '/alumni/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const EventsIndexRoute = EventsIndexRouteImport.update({
+  id: '/events/',
+  path: '/events/',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const EventsEventIdRoute = EventsEventIdRouteImport.update({
   id: '/events/$eventId',
   path: '/events/$eventId',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JoinUsIndexRoute = JoinUsIndexRouteImport.update({
+  id: '/join-us/',
+  path: '/join-us/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TeamIndexRoute = TeamIndexRouteImport.update({
+  id: '/team/',
+  path: '/team/',
   getParentRoute: () => rootRouteImport,
 } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/events/$eventId': typeof EventsEventIdRoute
-  '/alumni': typeof AlumniIndexRoute
-  '/events': typeof EventsIndexRoute
-  '/join-us': typeof JoinUsIndexRoute
-  '/team': typeof TeamIndexRoute
+  '/alumni/': typeof AlumniIndexRoute
+  '/events/': typeof EventsIndexRoute
+  '/join-us/': typeof JoinUsIndexRoute
+  '/team/': typeof TeamIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -75,12 +75,7 @@ export interface FileRoutesById {
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
-    | '/'
-    | '/events/$eventId'
-    | '/alumni'
-    | '/events'
-    | '/join-us'
-    | '/team'
+    '/' | '/events/$eventId' | '/alumni/' | '/events/' | '/join-us/' | '/team/'
   fileRoutesByTo: FileRoutesByTo
   to: '/' | '/events/$eventId' | '/alumni' | '/events' | '/join-us' | '/team'
   id:
@@ -111,32 +106,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/team/': {
-      id: '/team/'
-      path: '/team'
-      fullPath: '/team'
-      preLoaderRoute: typeof TeamIndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/join-us/': {
-      id: '/join-us/'
-      path: '/join-us'
-      fullPath: '/join-us'
-      preLoaderRoute: typeof JoinUsIndexRouteImport
+    '/alumni/': {
+      id: '/alumni/'
+      path: '/alumni'
+      fullPath: '/alumni/'
+      preLoaderRoute: typeof AlumniIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/events/': {
       id: '/events/'
       path: '/events'
-      fullPath: '/events'
+      fullPath: '/events/'
       preLoaderRoute: typeof EventsIndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/alumni/': {
-      id: '/alumni/'
-      path: '/alumni'
-      fullPath: '/alumni'
-      preLoaderRoute: typeof AlumniIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/events/$eventId': {
@@ -144,6 +125,20 @@ declare module '@tanstack/react-router' {
       path: '/events/$eventId'
       fullPath: '/events/$eventId'
       preLoaderRoute: typeof EventsEventIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/join-us/': {
+      id: '/join-us/'
+      path: '/join-us'
+      fullPath: '/join-us/'
+      preLoaderRoute: typeof JoinUsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/team/': {
+      id: '/team/'
+      path: '/team'
+      fullPath: '/team/'
+      preLoaderRoute: typeof TeamIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
   }

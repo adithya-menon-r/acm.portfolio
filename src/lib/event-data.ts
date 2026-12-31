@@ -434,4 +434,34 @@ export const eventDb: Record<string, Event> = {
       "#Workshop",
     ],
   },
+  "reinforcement-learning-battle-of-the-dots": {
+    //events/reinforcement-learning-battle-of-the-dots is the route
+    name: "Reinforcement Learning & Battle of the Dots",
+    category: "Workshop",
+    sortDate: "2026/12/22",
+    displayDate: "22 Dec 2026",
+    details: "22nd December 2026 | Seminar Hall, Academic Block 3",
+    report:
+      "The OpenAI Student Collective and the ACM Student Chapter at Amrita Coimbatore organised \"Reinforcement Learning and Battle of the Dots\", the third workshop in their series. Over 80 students from CSE, EEE, CCE, AI, ELC and AAR explored how an agent learns to make decisions by observing the results of its actions.\n\nStudents began by tracing two routes through a maze, where each step before the final move cost one point. A six-move route scored -5, while a two-step detour brought the score down to -7, and students used these scores to explain why the agent would favour the shorter route. In the Frost Lake lab, students followed an agent across a grid of slippery tiles, where a move to the right could send it in another direction. Through repeated attempts, the speakers explained how Q-learning updates the estimated value of a move and why an agent benefits from exploring unfamiliar routes.\n\nThe evening wrapped up with Battle of the Dots, hosted by campus leads Vinayak S and Sai Khaushik. For the \"Roast Your Human\" challenge, each participant asked their ChatGPT Dot to write a light-hearted observation about them based on previous conversations, and fourteen students took the microphone to read their entries to the audience. The organisers recognised the top three entries, with the second-place entry capturing a familiar contrast between a student's plans for an early start and the reality of the next morning: \"You go to bed like a disciplined CEO and wake up like the office is closed.\"",
+    mainImage: "/events/rl-workshop/rl-workshop-1.jpg",
+    stats: [{ value: 80, suffix: "+ Students Attended" }],
+    gallery: [
+      "/events/rl-workshop/rl-workshop-2.jpg",
+      "/events/rl-workshop/rl-workshop-3.jpg",
+      "/events/rl-workshop/rl-workshop-4.jpg",
+      "/events/rl-workshop/rl-workshop-5.jpg",
+      "/events/rl-workshop/rl-workshop-6.jpg",
+      "/events/rl-workshop/rl-workshop-7.jpg",
+      "/events/rl-workshop/rl-workshop-8.jpg",
+    ],
+    tags: [
+      "#ReinforcementLearning",
+      "#QLearning",
+      "#AI",
+      "#OpenAI",
+      "#ACM",
+      "#Amrita",
+      "#Workshop",
+    ],
+  },
 };
